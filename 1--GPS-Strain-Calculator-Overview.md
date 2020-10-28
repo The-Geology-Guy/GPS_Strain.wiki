@@ -153,9 +153,9 @@ strain_viz_.map_symbol(strain_output.e1_2[0], strain_output.e1_2[1], rot=-strain
 
 ![image](https://github.com/The-Geology-Guy/GPS_Strain/blob/main/images/Finished_Maps/AC63_symbol_only.png)
 
-#### All possible symbols based on $e_{1H}$ and $e_{2H}$
+#### All possible symbols based on <img src="https://latex.codecogs.com/gif.latex?e_{1H}"/> and <img src="https://latex.codecogs.com/gif.latex?e_{2H}"/>
 
-![image](https://github.com/The-Geology-Guy/GPS_Strain/blob/main/images/Finished_Maps/Symbol_Types.png)
+![image](https://github.com/The-Geology-Guy/GPS_Strain/blob/main/images/Finished_Maps/Symbol_types.png)
 
 ### <a name="section1.3.5">1.3.5&nbsp;&nbsp; View the Map Symbol on a Map via Cartopy</a>
 
